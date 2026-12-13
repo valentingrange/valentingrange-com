@@ -1,8 +1,29 @@
-<html>
+<!doctype html>
+<html lang="fr">
     <head>
-    <title>4 jeux video sur switch</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>if(matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.dataset.bsTheme="dark"</script>
+    <title>Valentin Grange — guides, outils et jeux</title>
     <link rel="stylesheet" href="css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
+    <style>
+      body{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:#eeecfa;color:#1b1744;padding-top:76px}
+      [data-bs-theme="dark"] body{background:#121030;color:#f0eeff}
+      .hero{background:linear-gradient(125deg,#2b2466,#5b4bd6);color:#fff;border-radius:28px;padding:clamp(24px,5vw,52px)}
+      .hero h1{font-weight:800;color:inherit}
+      h2{font-weight:800;margin:48px 0 16px;scroll-margin-top:80px}
+      .card{height:100%;border:0;border-radius:22px;overflow:hidden;box-shadow:0 6px 0 #1b174422;transition:transform .2s}
+      .card:hover{transform:translateY(-4px)}
+      .card-img-top{aspect-ratio:16/9;object-fit:cover}
+      .card-title{font-weight:800}
+      a.card-home{display:block;height:100%;color:inherit;text-decoration:none}
+      .card.projet{flex-direction:row}
+      .projet img{width:35%;max-width:220px;object-fit:cover}
+      .jeux .projet{flex-direction:row-reverse}
+      @media(prefers-reduced-motion:reduce){.card{transition:none}}
+    </style>
     </head>
     <body>
         <nav class="navbar navbar-expand-lg fixed-top bg-body-tertiary">
@@ -20,6 +41,8 @@
                       <li><hr class="dropdown-divider"></li>
                       <li><a class="dropdown-item" href="jeux-videos/zelda-breath-of-the-wild/solution.html">Solution du jeu</a></li>
                       <li><a class="dropdown-item" href="jeux-videos/zelda-breath-of-the-wild/astuce.html">Astuce</a></li>
+                      <li><a class="dropdown-item" href="jeux-videos/zelda-breath-of-the-wild/relais.html">Relais</a></li>
+                      <li><a class="dropdown-item" href="jeux-videos/zelda-breath-of-the-wild/inventaire-complet.html">Inventaire complet</a></li>
                     </ul>
                   </li>
                   <li class="nav-item dropdown">
@@ -47,19 +70,24 @@
                       <li><hr class="dropdown-divider"></li>
                       <li><a class="dropdown-item" href="jeux-videos/mario-odyssey/astuce.html">Astuce de jeu</a></li>
                       <li><a class="dropdown-item" href="jeux-videos/mario-odyssey/lunes/lunes.html">Emplacement des lunes</a></li>
+                      <li><a class="dropdown-item" href="jeux-videos/mario-odyssey/lunes-roche-lunaire/lunes-roche-lunaire.html">Lunes de roche lunaire</a></li>
                     </ul>
                   </li>
+                  <li class="nav-item"><a class="nav-link" href="#outils">Outils</a></li>
+                  <li class="nav-item"><a class="nav-link" href="#jeux">Mes jeux</a></li>
                 </ul>
               </div>
             </div>
         </nav>
       <div class="content">
         <div class="container">
-        <h1 class="home">Bienvenue sur 4 jeux vidéo sur Switch !</h1><p>#Tony Marchand</p>
+        <div class="hero">
+        <h1 class="home">Bienvenue sur 4 jeux vidéo sur Switch !</h1>
         <p>Plongez dans l'univers captivant des jeux vidéo où chaque pixel raconte une histoire et chaque niveau vous entraîne dans une aventure unique.
           Explorez des récits épiques, découvrez des stratégies et rejoignez une communauté passionnée qui partage votre amour du jeu.
-          Préparez-vous à déchaîner votre imagination et à vivre des expériences inoubliables. L'aventure commence ici ! Nous parlerons de ces 4 jeux vidéos .</p>
-          <br>
+          Préparez-vous à déchaîner votre imagination et à vivre des expériences inoubliables. L'aventure commence ici ! Nous parlerons de ces 4 jeux vidéos.</p>
+        </div>
+        <h2 id="guides">Guides</h2>
         <div class="row row-cols-1 row-cols-md-2 g-4">
           <div class="col">
             <a href="jeux-videos/zelda-breath-of-the-wild/index.html" class="card-home">
@@ -106,54 +134,90 @@
             </a>
           </div>
         </div>
+        <h2 id="outils">Outils</h2>
+        <div class="row row-cols-1 row-cols-lg-2 g-4">
+          <div class="col">
+            <div class="card projet">
+              <img src="img/projets/command-blocks.svg" alt="">
+              <div class="card-body">
+                <h5 class="card-title">Command Block Studio</h5>
+                <p class="card-text">Planifier visuellement ses command blocks Minecraft.</p>
+                <!-- Quand c'est en ligne : <a class="btn btn-primary" href="#">Ouvrir</a> -->
+                <span class="badge text-bg-secondary">Bientôt</span>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card projet">
+              <img src="img/projets/cartoon-shader.svg" alt="">
+              <div class="card-body">
+                <h5 class="card-title">Cartoon Shader Studio</h5>
+                <p class="card-text">Une fenêtre Unity pour le cel-shading en URP.</p>
+                <!-- Quand c'est en ligne : <a class="btn btn-primary" href="#">Ouvrir</a> -->
+                <span class="badge text-bg-secondary">Bientôt</span>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card projet">
+              <img src="img/projets/seeds.svg" alt="">
+              <div class="card-body">
+                <h5 class="card-title">Visionneuse de seeds</h5>
+                <p class="card-text">Explorer la carte d’une seed Minecraft.</p>
+                <!-- Quand c'est en ligne : <a class="btn btn-primary" href="#">Ouvrir</a> -->
+                <span class="badge text-bg-secondary">Bientôt</span>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card projet">
+              <img src="img/projets/map-designer.svg" alt="">
+              <div class="card-body">
+                <h5 class="card-title">Map Designer</h5>
+                <p class="card-text">Créer un terrain et l’exporter vers Unity.</p>
+                <!-- Quand c'est en ligne : <a class="btn btn-primary" href="#">Ouvrir</a> -->
+                <span class="badge text-bg-secondary">Bientôt</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <h2 id="jeux">Mes jeux</h2>
+        <div class="row row-cols-1 g-4 jeux">
+          <div class="col">
+            <div class="card projet">
+              <img src="img/projets/tower-defense.svg" alt="">
+              <div class="card-body">
+                <h5 class="card-title">Tower defense 3D</h5>
+                <p class="card-text">En développement.</p>
+                <!-- Quand c'est en ligne : <a class="btn btn-primary" href="#">Ouvrir</a> -->
+                <span class="badge text-bg-secondary">Bientôt</span>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card projet">
+              <img src="img/projets/plateformer.svg" alt="">
+              <div class="card-body">
+                <h5 class="card-title">Plateformer 2D</h5>
+                <p class="card-text">Prototype.</p>
+                <a class="btn btn-primary" href="mes-jeux/platformer2d/platformer2d.html">Ouvrir</a>
+                <span class="badge text-bg-secondary">Bientôt</span>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card projet">
+              <img src="img/projets/star-retro.svg" alt="">
+              <div class="card-body">
+                <h5 class="card-title">Star retro</h5>
+                <p class="card-text">Jeu de vaisseau rétro, en développement.</p>
+                <!-- Quand c'est en ligne : <a class="btn btn-primary" href="#">Ouvrir</a> -->
+                <span class="badge text-bg-secondary">Bientôt</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-        <!--<table class="table table-hover">
-            <tr>
-              <td style="background-color: rgb(157, 168, 73);">&nbsp;</td>
-              <td style="background-color: rgb(157, 168, 73);">âge recommandé</td>
-              <td style="background-color: rgb(157, 168, 73);">âge joué</td>
-              <td style="background-color: rgb(157, 168, 73);"> sondage : à quel âge vous jouez</td>
-              <td style="background-color: rgb(157, 168, 73);">vers votre univers</td>
-              <td style="background-color: rgb(157, 168, 73);"></td>
-              <td style="background-color: rgb(157, 168, 73);"></td>
-            </tr> 
-            <tr>
-              <td style="background-color: rgb(212, 228, 91);">Zelda breath of the wild</td>
-              <td>12 ans</td>
-              <td>vers 10, 11 ans</td>
-              <td><button>7</button> <button>8</button> <button>9</button> <button>10</button> <button>11</button> <button>12</button> <button>13</button> <button>14</button> <button>15+</button></td>
-              <td><a href="jeux-videos/zelda-breath-of-the-wild/index.html"><button>zelda breath of the wild</button></a></td>
-              <td></td>
-              <td></td>
-            </tr>
-            <tr>
-              <td style="background-color: rgb(212, 228, 91);">Zelda tears of the kingdom</td>
-              <td>12 ans</td>
-              <td>vers 10, 11 ans</td>
-              <td><button>7</button> <button>8</button> <button>9</button> <button>10</button> <button>11</button> <button>12</button> <button>13</button> <button>14</button> <button>15+</button></td>
-              <td><a href="jeux-videos/zelda-tears-of-the-kingdom/index.html"><button>zelda tears of the kingdom</button></a></td>
-              <td></td>
-              <td></td>
-            </tr>    
-            <tr>
-              <td style="background-color: rgb(212, 228, 91);">Minecraft</td>
-              <td>7 ans</td>
-              <td>vers 6,8 ans</td>
-              <td><button>7</button> <button>8</button> <button>9</button> <button>10</button> <button>11</button> <button>12</button> <button>13</button> <button>14</button> <button>15+</button></td>
-              <td><a href="jeux-videos/minecraft/index.html"><button>minecraft</button></a></td>
-              <td></td>
-              <td></td>
-            </tr>   
-            <tr>
-              <td style="background-color: rgb(212, 228, 91);">Mario odyssey</td>
-              <td>7 ans</td>
-              <td>vers 6,8 ans</td>
-              <td><button>7</button> <button>8</button> <button>9</button> <button>10</button> <button>11</button> <button>12</button> <button>13</button> <button>14</button> <button>15+</button> </td>
-              <td><a href="jeux-videos/mario-odyssey/index.html"><button>mario odyssey</button></a></td>
-              <td></td>
-              <td></td>
-            </tr>
-          </table>-->
         <br id="bas">
       </div>
     <script src="js/bootstrap.bundle.min.js"></script>
