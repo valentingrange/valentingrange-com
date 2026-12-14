@@ -1,0 +1,42 @@
+COMMAND BLOCK STUDIO — fichier local
+
+1. Garde command-blocks.html et les dossiers css/, js/ et images/ côte à côte.
+   Code : css/style.css (styles), js/app.js (logique, découpée en sections numérotées), js/textures.js (textures intégrées en base64).
+2. Ouvre command-blocks.html dans Chrome / Edge / Safari / Firefox.
+3. Les textures Minecraft sont déjà intégrées (js/textures.js). Pour utiliser les tiennes, mets dans images/ des PNG nommés <type>_<condition>_<orientation>.png (ou avec _always / _redstone avant l'orientation). Les anciens fichiers sans orientation (ex. impulsion_conditionnel_always.png) sont ignorés : supprime-les si ton dossier images/ vient d'une ancienne version.
+4. Zoom : ⌘ (ou Ctrl) + molette, ou les boutons − / + en haut.
+5. Aimant (bouton en haut, désactivé par défaut) : colle les blocs entre eux et crée les liens.
+6. ⌘Z / ⌘Y : annuler / rétablir.
+7. Édition : le sélecteur « Bedrock / Java » en haut choisit la syntaxe utilisée pour vérifier et suggérer les commandes.
+   Icône œil dans la hiérarchie : masquer / afficher un bloc ou un groupe entier dans la scène (« Tout afficher » les remet tous).
+8. Groupes : clic sur la pastille de couleur pour changer la couleur ; Maj/⌘+clic sur plusieurs groupes puis « Grouper » pour imbriquer (5 niveaux max).
+   Les blocs collés bord à bord se relient automatiquement.
+   Boutons « Noms flèches » et « Cadres groupes » : masquer / afficher les noms sur les flèches et les cadres des groupes.
+   Position (x y z) : coordonnées dans le monde Minecraft (nombres ou ~), affichées sur le bloc.
+9. La scène est enregistrée dans le navigateur ; « Exporter » télécharge un .json.
+10. Textures © Mojang Studios : usage personnel uniquement, ne pas redistribuer.
+
+mon-dossier/
+├─ command-blocks.html
+├─ css/style.css
+├─ js/app.js
+├─ js/textures.js
+└─ images/
+   ├─ impulsion_inconditionnel_est.png          (type + condition + orientation)
+   ├─ chaine_conditionnel_nord.png
+   ├─ …
+   ├─ impulsion_inconditionnel_always_est.png   (optionnel : + redstone)
+   ├─ impulsion_conditionnel.png                (optionnel : sans orientation)
+   ├─ impulsion.png / chaine.png / repetition.png   (optionnel : par type)
+   └─ default.png                               (optionnel : tous les blocs)
+
+Nom = <type>_<condition>[_<redstone>]_<orientation>.png   (les morceaux entre [ ] sont facultatifs)
+  type         : impulsion | chaine | repetition
+  condition    : conditionnel | inconditionnel
+  redstone     : always (Always active) | redstone (Needs redstone)
+  orientation  : haut | bas | nord | sud | est | ouest
+
+Le bloc cherche du plus précis au plus général :
+  type_cond_redstone_orientation → type_cond_orientation → type_cond_redstone → type_cond → type → default
+Si aucune image n'existe, la texture pixel-art intégrée est utilisée.
+Images affichées uniquement quand le bloc est replié (2×2).

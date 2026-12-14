@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Command Block Studio (fichier local)</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Command Block Studio</h1>
+      <button data-add="impulse"><span class="ti"></span>Impulsion</button>
+      <button data-add="chain"><span class="ti"></span>Chaîne</button>
+      <button data-add="repeat"><span class="ti"></span>Répétition</button>
+      <button id="dup">Dupliquer</button>
+      <button id="del">Supprimer</button>
+      <select id="ed" title="Édition de Minecraft utilisée pour valider et suggérer les commandes">
+        <option value="bedrock">Bedrock</option>
+        <option value="java">Java</option></select>
+      <button id="vn" title="Afficher / masquer les noms sur les flèches">Noms flèches</button>
+      <button id="vf" title="Afficher / masquer les cadres des groupes">Cadres groupes</button>
+      <button
+        id="mag"
+        title="Aimant : colle les blocs entre eux et crée les liens automatiquement">
+        Aimant : off</button>
+      <span class="zm"
+        ><button id="zo" title="Dézoomer">−</button
+        ><button id="zv" title="Réinitialiser le zoom">100%</button
+        ><button id="zi" title="Zoomer">+</button></span>
+      <button id="exp" title="Télécharger la scène en JSON">Exporter</button>
+      <button id="imp" title="Charger une scène JSON">Importer</button>
+      <input type="file" id="fi" accept=".json,application/json" hidden/>
+      <span id="status">Local</span>
+    </header>
+    <main>
+      <nav id="tree"></nav>
+      <div id="scene">
+        <div id="sizer">
+          <div id="world">
+            <svg id="links">
+              <defs>
+                <marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                  <path d="M0,0L8,4L0,8z" fill="#888" />
+                </marker>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <aside id="insp"></aside>
+    </main>
+    <script src="js/textures.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
