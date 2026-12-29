@@ -3,56 +3,11 @@
     <title>jeux video </title>
     <link rel="stylesheet" href="../../css/bootstrap.min.css">
     <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/accueil-jeu.css">
     </head>
     <body>
-        <nav class="navbar navbar-expand-lg fixed-top bg-body-tertiary">
-            <div class="container-fluid">
-              <a class="navbar-brand" href="../../index.html">Accueil</a>
-              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-              </button>
-              <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                  <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Zelda Breath of the Wild</a>
-                    <ul class="dropdown-menu">
-                      <li><a class="dropdown-item" href="../zelda-breath-of-the-wild/index.html">Accueil</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="../zelda-breath-of-the-wild/solution.html">Solution du jeu</a></li>
-                      <li><a class="dropdown-item" href="../zelda-breath-of-the-wild/astuce.html">Astuce</a></li>
-                    </ul>
-                  </li>
-                  <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Zelda Tears of the Kingdom</a>
-                    <ul class="dropdown-menu">
-                      <li><a class="dropdown-item" href="../zelda-tears-of-the-kingdom/index.html">Accueil</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="../zelda-tears-of-the-kingdom/astuce.html">Astuce</a></li>
-                      <li><a class="dropdown-item" href="../zelda-tears-of-the-kingdom/solution.html">Solution</a></li>
-                    </ul>
-                  </li>
-                  <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Minecraft</a>
-                    <ul class="dropdown-menu">
-                      <li><a class="dropdown-item" href="../minecraft/index.html">Accueil</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="../minecraft/solution.html">Solution du jeu</a></li>
-                      <li><a class="dropdown-item" href="../minecraft/astuce.html">Astuce</a></li>
-                    </ul>
-                  </li>
-                  <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Mario Odyssey</a>
-                    <ul class="dropdown-menu">
-                      <li><a class="dropdown-item" href="../mario-odyssey/index.html">Accueil</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="../mario-odyssey/astuce.html">Astuce de jeu</a></li>
-                      <li><a class="dropdown-item" href="../mario-odyssey/lunes/lunes.html">Emplacement des lunes</a></li>
-                    </ul>
-                  </li>
-                </ul>
-              </div>
-            </div>
-        </nav>
+    <menu-principal></menu-principal>
+      <script src="../../js/menu.js"></script>
       <div class="content padding">
         <div class="gradient-mario">
             <h1>Mario Odyssey</h1>
@@ -68,11 +23,11 @@
 
         <img id="bas" class="mario-cover-image" src="https://assets.nintendo.com/image/upload/ar_16:9,c_lpad,w_1240/b_white/f_auto/q_auto/ncom/software/switch/70010000001130/c42553b4fd0312c31e70ec7468c6c9bccd739f340152925b9600631f2d29f8b5" alt="Super Mario Odyssey">
 
-        <div style="text-align:center;">
-            <a href="lunes/lunes.html"><button class="btn-custom">Lunes</button></a>
-            <a href="astuce.html"><button class="btn-custom">Astuce</button></a>
-            <a href="../../index.html#bas"><button class="btn-custom">Retour</button></a>
-        </div>
+        <nav class="choix choix--mario" aria-label="Pages du guide">
+            <a class="carte principale" href="lunes/lunes.html"><strong>Les lunes</strong><span>Leur emplacement, pays par pays.</span></a>
+            <a class="carte" href="astuce.html"><strong>Astuces</strong><span>Des conseils pour progresser dans le jeu.</span></a>
+            <a class="retour" href="../../index.html#bas">Retour à la liste des jeux</a>
+        </nav>
      </div>  
       <script src="../../js/bootstrap.bundle.min.js"></script>
     </body>

@@ -3,57 +3,11 @@
     <title>jeux video </title>
     <link rel="stylesheet" href="../../css/bootstrap.min.css">
     <link rel="stylesheet" href="../../css/style.css">
-    <link rel="stylesheet" href="../../css/style-minecraft.css">
+    <link rel="stylesheet" href="../../css/accueil-jeu.css">
     </head>
     <body class="black body-minecraft">
-        <nav class="navbar navbar-expand-lg fixed-top bg-body-tertiary">
-            <div class="container-fluid">
-              <a class="navbar-brand" href="../../index.html">Accueil</a>
-              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-              </button>
-              <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                  <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Zelda Breath of the Wild</a>
-                    <ul class="dropdown-menu">
-                      <li><a class="dropdown-item" href="../zelda-breath-of-the-wild/index.html">Accueil</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="../zelda-breath-of-the-wild/solution.html">Solution du jeu</a></li>
-                      <li><a class="dropdown-item" href="../zelda-breath-of-the-wild/astuce.html">Astuce</a></li>
-                    </ul>
-                  </li>
-                  <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Zelda Tears of the Kingdom</a>
-                    <ul class="dropdown-menu">
-                      <li><a class="dropdown-item" href="../zelda-tears-of-the-kingdom/index.html">Accueil</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="../zelda-tears-of-the-kingdom/astuce.html">Astuce</a></li>
-                      <li><a class="dropdown-item" href="../zelda-tears-of-the-kingdom/solution.html">Solution</a></li>
-                    </ul>
-                  </li>
-                  <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Minecraft</a>
-                    <ul class="dropdown-menu">
-                      <li><a class="dropdown-item" href="../minecraft/index.html">Accueil</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="../minecraft/solution.html">Solution du jeu</a></li>
-                      <li><a class="dropdown-item" href="../minecraft/astuce.html">Astuce</a></li>
-                    </ul>
-                  </li>
-                  <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Mario Odyssey</a>
-                    <ul class="dropdown-menu">
-                      <li><a class="dropdown-item" href="../mario-odyssey/index.html">Accueil</a></li>
-                      <li><hr class="dropdown-divider"></li>
-                      <li><a class="dropdown-item" href="../mario-odyssey/astuce.html">Astuce de jeu</a></li>
-                      <li><a class="dropdown-item" href="../mario-odyssey/lunes/lunes.html">Emplacement des lunes</a></li>
-                    </ul>
-                  </li>
-                </ul>
-              </div>
-            </div>
-        </nav>  
+        <menu-principal></menu-principal>
+      <script src="../../js/menu.js"></script>  
         <div class="padding content">
         <div class="hero-minecraft">
             <h1>Minecraft</h1>
@@ -64,11 +18,11 @@
             <p>Explorez un monde infini, minez des ressources, construisez des structures et affrontez des créatures hostiles pour survivre et libérer votre créativité.</p>
         </div>
         <img class="img-minecraft" src="https://gaming-cdn.com/images/products/442/orig/minecraft-java-bedrock-edition-java-bedrock-edition-pc-jeu-cover.jpg?v=1716387513" alt="Minecraft Wallpaper">
-        <div style="text-align:center;">
-            <a href="solution.html"><button class="btn-minecraft">Solution</button></a>
-            <a href="astuce.html"><button class="btn-minecraft">Astuces</button></a>
-            <a href="../../index.html#bas"><button class="btn-minecraft">Retour</button></a>
-        </div>
+        <nav class="choix choix--minecraft" aria-label="Pages du guide">
+            <a class="carte principale" href="solution.html"><strong>Solution</strong><span>Le guide de survie, du premier jour au Dragon.</span></a>
+            <a class="carte" href="astuce.html"><strong>Astuces</strong><span>Petits guides pratiques pour bien démarrer.</span></a>
+            <a class="retour" href="../../index.html#bas">Retour à la liste des jeux</a>
+        </nav>
     </div>
     <script src="../../js/bootstrap.bundle.min.js"></script>
     </body>

@@ -1,0 +1,16 @@
+/* Cartes de navigation des pages d'accueil de jeu */
+.choix{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;width:90%;max-width:1100px;margin:30px auto 0;}
+.choix a.carte{grid-column:span 3;display:flex;flex-direction:column;justify-content:flex-end;min-height:170px;padding:24px 28px;border-radius:15px;text-decoration:none;color:#fff;background:var(--c1);border-bottom:8px solid var(--c2);transition:transform .2s,box-shadow .2s;}
+.choix a.carte:hover,.choix a.carte:focus-visible{transform:translateY(-5px);box-shadow:0 12px 24px rgba(0,0,0,.25);color:#fff;}
+.choix a.carte:focus-visible{outline:3px solid #222;outline-offset:3px;}
+.choix a.principale{background:linear-gradient(135deg,var(--c1),var(--c2));border-bottom-color:var(--c2);}
+.choix a.large{grid-column:1/-1;}
+.choix strong{font-size:2rem;line-height:1.15;margin-bottom:6px;}
+.choix span{font-size:1rem;}
+.choix a.retour{grid-column:1/-1;justify-self:center;margin-top:12px;color:#555;text-underline-offset:4px;}
+.choix--mario{--c1:#d40000;--c2:#8c1d10;}
+.choix--minecraft{--c1:#2f7d32;--c2:#5d4030;}
+.choix--botw{--c1:#0b7a44;--c2:#75611c;}
+.choix--totk{--c1:#17695c;--c2:#0c3b3a;}
+@media(max-width:700px){.choix a.carte{grid-column:1/-1;min-height:130px;}}
+@media(prefers-reduced-motion:reduce){.choix a.carte{transition:none;}.choix a.carte:hover{transform:none;}}
